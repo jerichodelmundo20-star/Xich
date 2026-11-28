@@ -1,4 +1,3 @@
-# Jericho Del Mundo
 ### Web Developer & Network Designer
 
 ## Who Am I?
